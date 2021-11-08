@@ -12,3 +12,5 @@ https://www.nber.org/research/data/nber-ces-manufacturing-industry-database
 
 * User-guid[user guide](https://www2.census.gov/programs-surveys/cbp/resources/2019_CBP_User_Guide.pdf)
 
+## District of census.gov
+https://www.census.gov/foreign-trade/schedules/d/distcode.html#39
