@@ -14,3 +14,10 @@ https://www.nber.org/research/data/nber-ces-manufacturing-industry-database
 
 ## District of census.gov
 https://www.census.gov/foreign-trade/schedules/d/distcode.html#39
+
+https://www.census.gov/foreign-trade/schedules/d/distcode.html#39
+https://www.census.gov/foreign-trade/reference/products/layouts/imdb.html#district
+
+## scholar
+https://www.ddorn.net/data.htm#County%20Industry%20Structure
+
