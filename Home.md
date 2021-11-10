@@ -21,3 +21,5 @@ https://www.census.gov/foreign-trade/reference/products/layouts/imdb.html#distri
 ## scholar
 https://www.ddorn.net/data.htm#County%20Industry%20Structure
 
+## Naics
+https://www.census.gov/naics/?58967?yearbck=1997
