@@ -1,6 +1,9 @@
 https://www.bls.gov/opub/mlr/2016/article/current-employment-statistics-survey-100-years-of-employment-hours-and-earnings.htm
 
-[CBS-Shipment](https://www.census.gov/quickfacts/fact/note/US/MAN450212)
+### [CBS-terms](https://www.census.gov/manufacturing/m3/definitions/index.html)
+
+### [CBS-Shipment](https://www.census.gov/quickfacts/fact/note/US/MAN450212)
+
 Manufacturing Value of Shipments (sector 31-33)
 Source: U.S. Census Bureau, Economic Census, 2012. Economic Census of the Island Areas, Puerto Rico, 2012. Both are updated every 5 years.
 
