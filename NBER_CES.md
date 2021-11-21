@@ -1,5 +1,6 @@
 https://www.bls.gov/opub/mlr/2016/article/current-employment-statistics-survey-100-years-of-employment-hours-and-earnings.htm
 
+### [Shipment](https://www.census.gov/manufacturing/m3/index.html)
 ### [CBS-terms](https://www.census.gov/manufacturing/m3/definitions/index.html)
 
 ### [CBS-Shipment](https://www.census.gov/quickfacts/fact/note/US/MAN450212)
